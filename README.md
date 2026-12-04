@@ -1,8 +1,6 @@
 # Paul Michael - Data Analysis Portfolio 
 
-Welcome! This repository contains the complete template for a professional, one-page data analysis portfolio website, hosted for free on GitHub Pages.
-
-## About This Portfolio Template
+## About This Portfolio 
 
 This portfolio is designed to demonstrate skills in:
 - Data visualization and storytelling
@@ -14,15 +12,20 @@ This portfolio is designed to demonstrate skills in:
 
 This template is set up to showcase your best work. You can easily customize the project cards in the `index.html` file.
 
-### Project Title One
-*Telco Customer Churn Analysis: This project analyzes customer churn data to identify key factors influencing customer retention.*
+## Telco Customer Churn Analysis
+*This project analyzes customer churn data to identify key factors influencing customer retention.*
 
-### Project Title Two
-*Superstore Sales Analysis. The project uses data cleaning, exploratory analysis, and visualization to identify key business insights and support data-driven decision-making., e.g., Creating an interactive sales dashboard in Power BI to identify trends*
+## Superstore Sales Analysis. 
+*The project uses data cleaning, exploratory analysis, and visualization to identify key business insights and support data-driven decision-making., e.g., Creating an interactive sales dashboard in Power BI to identify trends*
 
-### Project Title Three
-*Customer Insights Dashboard. An interactive dashboard designed to analyze customer behavior, purchasing patterns, sales performance, and key customer segments*
+## Customer Insights Dashboard
+*An interactive dashboard designed to analyze customer behavior, purchasing patterns, sales performance, and key customer segments*
 
+## Global Health insight 2026
+* An exploratory data analytics project investigating global health indicators across countries and continents using Gapminderheath datasets.*
+
+### Project Title Five
+*GB Employment Dashboard.twbx*
 
 ## 🛠️ Skills
 
